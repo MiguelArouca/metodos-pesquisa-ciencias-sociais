@@ -1,0 +1,5 @@
+.DS_Store
+.claude/
+leituras/
+# PDFs originais (com nomes acentuados) — publicamos as cópias limpas em pdfs/
+/*.pdf
